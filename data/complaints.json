@@ -1,0 +1,44 @@
+[
+  {
+    "id": "CMP-1001",
+    "title": "Hostel: Poor room maintenance",
+    "description": "Reporting an issue regarding poor room maintenance in the hostel area.",
+    "category": "Hostel",
+    "departmentId": "hostel",
+    "location": "Hostel Block A, Floor 3",
+    "priority": "Medium",
+    "status": "Resolved",
+    "submittedBy": "Kanuru Sirisha",
+    "studentId": "21CSE0482",
+    "studentEmail": "sirisha.kanuru@campus.edu",
+    "isAnonymous": false,
+    "assignedTo": "Meera Krishnan",
+    "createdAt": "2026-12-28T17:07:46.343Z",
+    "updatedAt": "2026-12-28T17:08:02.623Z",
+    "slaDueAt": "2026-12-31T17:07:46.343Z",
+    "upvotes": 1,
+    "upvotedBy": [
+      "voter-my7huduw-j52nkx"
+    ],
+    "attachments": [],
+    "timeline": [
+      {
+        "id": "tl-1a2f1096-3ea5-4d03-b1f1-7ca3abaf5733",
+        "author": "Kanuru Sirisha",
+        "role": "student",
+        "timestamp": "2026-12-28T17:07:46.343Z",
+        "type": "created",
+        "message": "Ticket submitted and routed to Hostel Welfare Office."
+      },
+      {
+        "id": "tl-aff7f9a4-bf7a-48b0-939d-40bebd13e11f",
+        "author": "Dr. Aris Rahman",
+        "role": "admin",
+        "timestamp": "2026-12-28T17:08:02.623Z",
+        "type": "status",
+        "message": "Status changed from Open to Resolved."
+      }
+    ],
+    "resolvedAt": "2026-12-28T17:08:02.623Z"
+  }
+]
